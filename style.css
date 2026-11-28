@@ -283,7 +283,9 @@ body {
 
 
 .client-logos {
-    width: 100%;
+    width: 100vw;
+    max-width: 100vw;
+    margin-left: calc(50% - 50vw);
     overflow: hidden;
 }
 
@@ -292,7 +294,7 @@ body {
     align-items: center;
     width: max-content;
     gap: 100px;
-    animation: logoScroll 25s linear infinite;
+    animation: logoScroll 20s linear infinite;
 }
 
 .client-logo {
@@ -665,11 +667,12 @@ body {
 .trust-content ul {
     padding: 0;
     margin: 0 auto;
-    list-style-position: inside;
-    text-align: center;
+    list-style-position: outside;
+    text-align: left;
     font-size: 16px;
     line-height: 2;
     color: #030000;
+    display: inline-block;
 }
 
 /* Mobile Responsive */
