@@ -1,16 +1,6 @@
 
-const indicators = document.querySelectorAll(".hero-indicators button");
+/* Success Stories */
 
-indicators.forEach((button) => {
-    button.addEventListener("click", () => {
-
-        indicators.forEach((item) => {
-            item.classList.remove("active");
-        });
-
-        button.classList.add("active");
-    });
-});
 const stories = [
     {
         logo: "assets/piramal.png",
@@ -59,6 +49,9 @@ document.getElementById("previousStory").addEventListener("click", function () {
     showStory(currentStory);
 });
 
+
+/* Hero Slider */
+
 const heroSection = document.getElementById("heroSection");
 
 const heroIndicators = document.querySelectorAll(
@@ -76,17 +69,13 @@ heroIndicators.forEach((button, index) => {
 
     button.addEventListener("click", function () {
 
-        // Change Background Image
         heroSection.style.backgroundImage =
             `url("${images[index]}")`;
 
-        // Update Active Circle
         heroIndicators.forEach(btn => {
             btn.classList.remove("active");
         });
 
         this.classList.add("active");
-
     });
-
 });

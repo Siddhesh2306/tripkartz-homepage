@@ -10,6 +10,7 @@ body {
     font-family: Arial, sans-serif;
 }
 
+
 /* Header */
 .main-header {
     position: absolute;
@@ -43,15 +44,16 @@ body {
 .nav-link {
     font-size: 16px;
     font-weight: bold;
-    color:black;
+    color: black;
     margin: 0 5px;
     transition: all 0.3s ease;
 }
-.nav-link:hover{
+
+.nav-link:hover {
     color: orange;
     text-shadow: 0 0 8px rgba(255, 193, 7, 0.7);
-   
 }
+
 .enquire-btn {
     display: inline-flex;
     align-items: center;
@@ -65,10 +67,10 @@ body {
     font-size: 16px;
     font-weight: 600;
 }
-.enquire-btn:hover{
-    background:#22145e;
+
+.enquire-btn:hover {
+    background: #22145e;
     color: #ddd;
-    
 }
 
 .enquire-btn i {
@@ -84,7 +86,6 @@ body {
 }
 
 /* Services Dropdown */
-
 .nav-item.dropdown {
     position: relative;
 }
@@ -94,7 +95,7 @@ body {
     padding: 8px;
     border: none;
     border-radius: 10px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
     margin-top: 10px !important;
 }
 
@@ -110,7 +111,27 @@ body {
     background: #173e67;
     color: #ffffff;
 }
+/* Services Dropdown */
+/* तुझा existing code इथे */
 
+/* Mobile Navbar Fix */
+@media (max-width: 576px) {
+    .navbar {
+        margin-left: 12px;
+        margin-right: 12px;
+        padding: 10px 15px;
+        flex-wrap: nowrap;
+    }
+
+    .navbar-brand {
+        margin-left: 0;
+        margin-right: auto;
+    }
+
+    .navbar-toggler {
+        flex-shrink: 0;
+    }
+}
 
 /* Hero */
 
@@ -163,10 +184,12 @@ body {
     margin-top: 20px;
     padding: 10px 18px;
 }
+
 .bi-car-front-fill {
     font-size: 15px;
     color: white;
 }
+
 .hero-btn:hover {
     display: inline-flex;
     align-items: center;
@@ -181,21 +204,26 @@ body {
     transition: all 0.35s ease;
 }
 
+/* Slider Indicators */
+
 .hero-indicators {
+    position: absolute;
+    bottom: 25px;
+    left: 10%;
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 40px;
 }
 
 .hero-indicators button {
-    width: 30px;
-    height: 30px;
+    width: 50px;
+    height: 50px;
     padding: 0;
-    border: 2px solid #ccc;
+    border: 1px solid #ffffff;
     border-radius: 50%;
     overflow: hidden;
     cursor: pointer;
-    background: transparent;
+    background: #a9b6bd;
     flex-shrink: 0;
 }
 
@@ -211,26 +239,8 @@ body {
     transform: scale(1.12);
 }
 
-/* Slider indicators */
-.hero-indicators {
-    position: absolute;
-    bottom: 25px;
-    left: 10%;
-    display: flex;
-    gap: 40px;
-}
-
-.hero-indicators button {
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    border: 1px solid #ffffff;
-    background: #a9b6bd;
-    cursor: pointer;
-}
-
-
 /* Responsive */
+
 @media (max-width: 991px) {
 
     .main-header {
@@ -281,10 +291,8 @@ body {
 
 /* Client Logos Section */
 
-
 .client-logos {
     width: 100vw;
-    max-width: 100vw;
     margin-left: calc(50% - 50vw);
     overflow: hidden;
 }
@@ -301,8 +309,8 @@ body {
     flex: 0 0 150px;
     display: flex;
     justify-content: center;
-    margin-top: 10px;
     align-items: center;
+    margin-top: 10px;
 }
 
 .client-logo img {
@@ -323,6 +331,7 @@ body {
     from {
         transform: translateX(0);
     }
+
     to {
         transform: translateX(-50%);
     }
@@ -332,7 +341,6 @@ body {
 .client-logos:hover .client-track {
     animation-play-state: paused;
 }
-
 
 /* Services Section */
 
@@ -346,7 +354,6 @@ body {
     color: #173e67;
     font-size: 28px;
     font-weight: 700;
-    margin-bottom: px;
 }
 
 .section-title span {
@@ -399,6 +406,7 @@ body {
 }
 
 /* Content */
+
 .service-content {
     position: absolute;
     bottom: 15px;
@@ -409,16 +417,15 @@ body {
     text-align: center;
     transition: all 0.4s ease;
 }
+
 .service-content h3 {
     position: absolute;
     bottom: 0;
     left: 0;
     right: 0;
-
     font-size: 17px;
     font-weight: 700;
     margin-bottom: 0;
-
     text-align: center;
     transition: all 0.4s ease;
 }
@@ -515,7 +522,6 @@ body {
     }
 }
 
-
 /* Why TripkartZ Section */
 
 .why-section {
@@ -536,6 +542,8 @@ body {
 .why-card:hover {
     transform: translateY(-4px);
 }
+
+/* Background Images */
 
 .why-one {
     background-image: url("assets/why1.jpg");
@@ -561,6 +569,8 @@ body {
     background-image: url("assets/why6.jpg");
 }
 
+/* Overlay */
+
 .why-overlay {
     position: absolute;
     inset: 0;
@@ -570,6 +580,8 @@ body {
         rgba(0, 0, 0, 0.05)
     );
 }
+
+/* Content */
 
 .why-content {
     position: absolute;
@@ -592,7 +604,10 @@ body {
     margin-bottom: 0;
 }
 
+/* Mobile Responsive */
+
 @media (max-width: 576px) {
+
     .why-section {
         padding: 35px 0 45px;
     }
@@ -601,7 +616,6 @@ body {
         height: 190px;
     }
 }
-
 
 
 /* Trust Section */
@@ -636,10 +650,7 @@ body {
     height: 100%;
     object-fit: cover;
     border-radius: 12px;
-
-    /* Shadow Effect */
     box-shadow: 0 50px 50px rgba(0, 0, 0, 0.945);
-
     transition: all 0.4s ease;
 }
 
@@ -712,7 +723,6 @@ body {
 
 /* Success Stories Section */
 
-
 .success-logo img {
     max-width: 140px;
     max-height: 65px;
@@ -744,11 +754,9 @@ body {
     max-width: 850px;
     min-height: 250px;
     margin: auto;
-
     display: grid;
     grid-template-columns: 1fr 1.2fr 1fr;
     grid-template-rows: 1fr 1fr 1fr;
-
     align-items: center;
     justify-items: center;
     gap: 12px 20px;
@@ -757,15 +765,11 @@ body {
 .success-card {
     grid-column: 2;
     grid-row: 1 / 4;
-
     width: 100%;
     min-height: 210px;
-
     background: #f0eff9;
     border-radius: 15px;
-
     padding: 25px 28px;
-
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -794,6 +798,8 @@ body {
     margin-top: 12px;
 }
 
+/* Success Logos */
+
 .success-logo {
     color: #28608b;
     font-size: 15px;
@@ -805,6 +811,7 @@ body {
     grid-column: 1;
     grid-row: 1;
 }
+
 .logo-yamaha {
     grid-column: 1;
     grid-row: 2;
@@ -832,6 +839,8 @@ body {
     color: #222;
 }
 
+/* Navigation */
+
 .success-navigation {
     display: flex;
     justify-content: center;
@@ -856,6 +865,8 @@ body {
     color: #173e67;
 }
 
+/* Mobile Responsive */
+
 @media (max-width: 576px) {
 
     .success-layout {
@@ -867,6 +878,7 @@ body {
         min-height: 230px;
         padding: 15px 10px;
     }
+
     .success-card h3 {
         display: flex;
         font-size: 16px;
@@ -875,15 +887,7 @@ body {
         margin-bottom: 20px;
     }
 
-    .success-card h3 img {
-        max-width: 150px;
-        max-height: 55px;
-        width: auto;
-        height: auto;
-        object-fit: contain;
-}
-  
-  .success-card p {
+    .success-card p {
         font-size: 10px;
     }
 
@@ -892,9 +896,7 @@ body {
     }
 }
 
-
 /* Partner Brands */
-
 
 .partners-section {
     padding: 50px 0;
@@ -937,7 +939,10 @@ body {
     transform: scale(1.12);
 }
 
+/* Mobile Responsive */
+
 @media (max-width: 576px) {
+
     .partners-section h3 {
         font-size: 18px;
     }
@@ -1036,9 +1041,10 @@ body {
     background: #ffffff;
 }
 
-/* Mobile Responsive */
+/* Tablet Responsive */
 
 @media (max-width: 991px) {
+
     .faq-heading {
         font-size: 32px;
         position: static;
@@ -1046,7 +1052,10 @@ body {
     }
 }
 
+/* Mobile Responsive */
+
 @media (max-width: 576px) {
+
     .faq-section {
         padding: 45px 0;
     }
@@ -1066,13 +1075,7 @@ body {
     }
 }
 
-
-
-/* Footer */
-
-
-/* FOOTER SECTION */
-
+/* Footer Section */
 
 .main-footer {
     padding: 40px 0 18px;
@@ -1168,23 +1171,19 @@ body {
     color: #ffffff;
     border-radius: 35px;
     padding: 12px 18px;
-
     display: flex;
     justify-content: space-around;
     align-items: center;
-
     margin-top: 10px;
 }
 
 .stat-item {
     flex: 1;
-
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 10px;
-
-    border-right: 1px solid rgba(255,255,255,0.5);
+    border-right: 1px solid rgba(255, 255, 255, 0.5);
 }
 
 .stat-item:last-child {
@@ -1193,7 +1192,7 @@ body {
 
 .stat-item i {
     font-size: 22px;
-    border: 1px solid rgba(255,255,255,0.6);
+    border: 1px solid rgba(255, 255, 255, 0.6);
     border-radius: 6px;
     padding: 5px;
 }
@@ -1271,9 +1270,7 @@ body {
     color: #174578;
 }
 
-/* ==============================
-   RESPONSIVE DESIGN
-================================ */
+/* Responsive Design */
 
 @media (max-width: 767px) {
 
@@ -1303,10 +1300,8 @@ body {
 
     .footer-stats {
         border-radius: 15px;
-
         display: grid;
         grid-template-columns: 1fr 1fr;
-
         gap: 18px 5px;
         padding: 18px 10px;
     }
@@ -1343,5 +1338,4 @@ body {
     .footer-social {
         justify-content: center;
     }
-
 }
